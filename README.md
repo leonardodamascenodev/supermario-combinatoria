@@ -41,10 +41,10 @@ Tudo fica em **um único arquivo HTML**: não precisa instalar nada nem rodar se
 
 | Integrante |
 |---|
-| Integrante 1 |
-| Integrante 2 |
-| Integrante 3 |
-| Integrante 4 |
+| Integrante 1 | Leonardo Correia Damasceno |
+| Integrante 2 | Vitor dos Santos Gonçalves da Silva |
+| Integrante 3 | Heloisa Gigliott Sorocca |
+| Integrante 4 | Ana Vitória Napoli Sigole |
 
 ## 🎮 Como jogar
 
