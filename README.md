@@ -11,7 +11,7 @@ Um jogo educativo para a sala de aula: 10 fases, 10 perguntas, resolução passo
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Web Audio API](https://img.shields.io/badge/Web%20Audio%20API-8E44FF?style=for-the-badge)
 
-### [▶ JOGAR AGORA](https://leonardodamascenodev.github.io/super-combinatoria/)
+### [▶ JOGAR AGORA](https://leonardodamascenodev.github.io/supermario-combinatoria/)
 
 ![Tela inicial](docs/tela-inicial.png)
 
@@ -26,6 +26,16 @@ Um jogo educativo para a sala de aula: 10 fases, 10 perguntas, resolução passo
 O jogo foi pensado para ser **projetado em sala de aula**: cores vibrantes, alto contraste, botões grandes e textos legíveis à distância.
 
 Tudo fica em **um único arquivo HTML**: não precisa instalar nada nem rodar servidor. Os sons e a música são gerados em tempo real pelo navegador com a Web Audio API, sem nenhum arquivo de áudio.
+
+## 🎬 Gameplay
+
+<div align="center">
+
+![Gameplay: acerto com moeda, transição pelo cano e erro com dano](docs/gameplay.gif)
+
+*Acerto com moeda → entrada no cano → mapa → nova fase → erro com dano e resolução*
+
+</div>
 
 ## 👥 Grupo
 
@@ -117,14 +127,14 @@ Baixe o `index.html` e dê dois cliques. Pronto!
 **Opção 2: clonando o repositório**
 
 ```bash
-git clone https://github.com/leonardodamascenodev/super-combinatoria.git
-cd super-combinatoria
+git clone https://github.com/leonardodamascenodev/supermario-combinatoria.git
+cd supermario-combinatoria
 # abra o index.html no navegador
 ```
 
 **Opção 3: GitHub Pages**
 
-Em **Settings → Pages**, escolha a branch `main` e a pasta `/ (root)`. O jogo fica disponível em `https://leonardodamascenodev.github.io/super-combinatoria/`.
+Em **Settings → Pages**, escolha a branch `main` e a pasta `/ (root)`. O jogo fica disponível em `https://leonardodamascenodev.github.io/supermario-combinatoria/`.
 
 > 💡 **Dica:** com internet, o jogo carrega as fontes pixeladas (Google Fonts) e o efeito de confete. Sem internet ele funciona normalmente, só que com uma fonte alternativa e fogos mais simples.
 
@@ -172,10 +182,12 @@ Nenhum arquivo de áudio é usado. Cada som é sintetizado com **osciladores** (
 ## 📁 Estrutura
 
 ```
-super-combinatoria/
+supermario-combinatoria/
 ├── index.html        # o jogo completo (HTML + CSS + JS)
 ├── README.md
-└── docs/             # capturas de tela usadas no README
+├── .nojekyll         # GitHub Pages serve os arquivos como estão
+└── docs/             # imagens usadas no README
+    ├── gameplay.gif
     ├── tela-inicial.png
     ├── pergunta.png
     ├── resolucao.png
